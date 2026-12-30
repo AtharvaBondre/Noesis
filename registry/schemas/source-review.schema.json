@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source-review.schema.json",
+  "title": "Noesis source review record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "kind",
+    "title",
+    "status",
+    "path",
+    "source",
+    "evaluation_state"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^source-[0-9]{8}-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "kind": {
+      "const": "source_review"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": ["pending", "in-review", "reviewed", "quarantined", "rejected"]
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "revision", "author", "license", "content_sha256"],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "evaluation_state": {
+      "enum": ["not-started", "planned", "running", "passed", "failed", "blocked", "not-applicable"]
+    },
+    "related_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "default": []
+    }
+  }
+}

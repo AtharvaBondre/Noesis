@@ -1,0 +1,26 @@
+title: "[Idea] "
+labels:
+  - discussion
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What evidence-backed need could Noesis address?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: Describe the outcome, affected repository area, and how it could be evaluated.
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Boundaries and trade-offs
+      description: Note provenance, licensing, safety, privacy, or synchronization concerns.
+    validations:
+      required: true

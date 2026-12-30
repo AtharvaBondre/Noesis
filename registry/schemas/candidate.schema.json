@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "candidate.schema.json",
+  "title": "Noesis candidate record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "title", "status", "path", "source_ids"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^candidate-[0-9]{8}-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "kind": {
+      "const": "candidate"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "quarantined",
+        "ready-for-evaluation",
+        "evaluating",
+        "accepted",
+        "promoted",
+        "retired",
+        "rejected"
+      ]
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^source-[0-9]{8}-[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "uniqueItems": true
+    },
+    "related_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "default": []
+    }
+  }
+}

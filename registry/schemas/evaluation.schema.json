@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "evaluation.schema.json",
+  "title": "Noesis evaluation record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "title", "status", "path", "candidate_id"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^evaluation-[0-9]{8}-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "kind": {
+      "const": "evaluation"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": ["planned", "running", "passed", "failed", "blocked"]
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "candidate_id": {
+      "type": "string",
+      "pattern": "^candidate-[0-9]{8}-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "related_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "default": []
+    }
+  }
+}

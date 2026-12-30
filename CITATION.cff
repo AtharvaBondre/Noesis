@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Noesis, please cite it using this metadata."
+title: Noesis
+type: software
+version: 0.2.0
+date-released: "2026-12-30"
+authors:
+  - family-names: Bondre
+    given-names: Atharva
+repository-code: "https://github.com/AtharvaBondre/Noesis"
+url: "https://github.com/AtharvaBondre/Noesis"
+license: MIT
+abstract: >-
+  A provenance-first repository for external skill research, experiments,
+  evaluations, and personal skill development.
+keywords:
+  - provenance
+  - research
+  - evaluation
+  - agent-skills

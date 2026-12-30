@@ -1,0 +1,43 @@
+.DS_Store
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*credentials*.md
+*credentials*.json
+test-credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kubeconfig
+kubeconfig*
+*.tfstate
+*.tfstate.*
+
+# Private evidence and local scratch space
+evidence/raw/
+results/private/
+local/
+tmp/
+.tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# JavaScript
+node_modules/
+
+# Editors and build output
+.idea/
+.vscode/
+dist/
+build/
+coverage/

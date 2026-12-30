@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "decision.schema.json",
+  "title": "Noesis decision record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "title", "status", "path", "subject_ids", "outcome"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^decision-[0-9]{8}-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "kind": {
+      "const": "decision"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": ["proposed", "accepted", "rejected", "superseded"]
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "outcome": {
+      "enum": ["accept", "reject", "quarantine", "revise", "promote", "retire"]
+    },
+    "related_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "default": []
+    }
+  }
+}

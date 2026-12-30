@@ -1,0 +1,946 @@
+{
+  "candidate_payload_sha256": "a66535f385047635e7d506a41dbaca771fcb48cf25c8a054481cbb6f1a2dce59",
+  "candidates": [
+    {
+      "aliases": [],
+      "blockers": [
+        "Define the behavioral delta from the standalone evaluation harness candidate."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Agent evaluation and observability loop",
+      "disposition": "discovery",
+      "domains": [
+        "agent-observability",
+        "evaluation"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-agent-evaluation-observability-loop",
+      "normalized_name": "agent-evaluation-observability-loop",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed to close the loop between skill behavior, traces, evaluations, and improvements.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "Claude Skills API publisher and version reconciler"
+      ],
+      "blockers": [
+        "Destructive delete operations require an explicit authorization gate.",
+        "The upstream API is beta and needs version-drift tests."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Claude Skills API lifecycle manager",
+      "disposition": "priority-review",
+      "domains": [
+        "agent-skills",
+        "lifecycle-management"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-claude-skills-api-lifecycle-manager",
+      "normalized_name": "claude-skills-api-lifecycle-manager",
+      "providers": [
+        "Anthropic"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "specified",
+          "original_status": "converged priority 4",
+          "reason": "Would package, create, version, compare, download, roll back, and approval-gate destructive deletion for the beta Skills API.",
+          "reference": "https://platform.claude.com/docs/en/api/python/beta/skills",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "Cross-agent parity tester"
+      ],
+      "blockers": [
+        "Define comparable fixtures and runtime-specific allowances."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Cross-agent Codex and Claude parity tester",
+      "disposition": "discovery",
+      "domains": [
+        "agent-skills",
+        "evaluation"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-cross-agent-codex-claude-parity-tester",
+      "normalized_name": "cross-agent-codex-claude-parity-tester",
+      "providers": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed to verify that one skill preserves intent, safety, and output quality across agent runtimes.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Define how runtime installations and external dependents are discovered."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Deprecation and replacement manager",
+      "disposition": "discovery",
+      "domains": [
+        "agent-skills",
+        "lifecycle-management"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-deprecation-replacement-manager",
+      "normalized_name": "deprecation-replacement-manager",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed to retire stale skills while preserving successors, rollback points, and routing continuity.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Define a portable lock and runtime resolution contract."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "External official-skill companion linker",
+      "disposition": "discovery",
+      "domains": [
+        "agent-skills",
+        "provenance"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-external-official-skill-companion-linker",
+      "normalized_name": "external-official-skill-companion-linker",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed to pin and route to strong upstream skills without copying them into Noesis.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "External skill curator and trust scorer"
+      ],
+      "blockers": [
+        "Needs malicious, stale, unlicensed, high-star duplicate, and remote-instruction pressure cases."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "External skill curator",
+      "disposition": "priority-review",
+      "domains": [
+        "agent-skills",
+        "provenance",
+        "security"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-external-skill-curator",
+      "normalized_name": "external-skill-curator",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "specified",
+          "original_status": "converged priority 1",
+          "reason": "Would normalize provenance, license, freshness, scans, local overlap, parent-star detection, and quarantine evidence before installation.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "find-skills"
+      ],
+      "blockers": [
+        "Resolve the reported scanner warning before any execution."
+      ],
+      "candidate_types": [
+        "external-companion"
+      ],
+      "display_name": "Vercel find-skills",
+      "disposition": "reference-only",
+      "domains": [
+        "agent-skills",
+        "discovery"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-find-skills",
+      "normalized_name": "find-skills",
+      "providers": [
+        "Vercel"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "reference-only",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 68; borrow discovery UX only",
+          "reason": "Useful discovery interface, but it overweights installs and stars and does not enforce Noesis safety, license, or deduplication gates.",
+          "reference": "https://github.com/vercel-labs/agent-skills",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "gcloud skill"
+      ],
+      "blockers": [
+        "Pin the exact child path and immutable revision before runtime use."
+      ],
+      "candidate_types": [
+        "external-companion"
+      ],
+      "display_name": "Google gcloud",
+      "disposition": "priority-review",
+      "domains": [
+        "cloud-operations",
+        "gcp"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-gcloud",
+      "normalized_name": "gcloud",
+      "providers": [
+        "Google Cloud"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 88; strong pinned companion or adapted safety reference",
+          "reason": "Official active source with command validation, project and location scoping, data reduction, a denylist, and discovery workflows.",
+          "reference": "https://github.com/google/skills",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Compare against the official gcloud and gke-observability skills before authoring."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "GCP CLI and GKE operator guard",
+      "disposition": "discovery",
+      "domains": [
+        "cloud-operations",
+        "gcp",
+        "kubernetes",
+        "safety"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-gcp-cli-gke-operator-guard",
+      "normalized_name": "gcp-cli-gke-operator-guard",
+      "providers": [
+        "Google Cloud"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed as a local safety and authorization layer around official Google Cloud and GKE companions.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Complete companion comparison before deciding whether a local skill is justified."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Generic Terraform safety operator",
+      "disposition": "discovery",
+      "domains": [
+        "infrastructure-as-code",
+        "safety"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-generic-terraform-safety-operator",
+      "normalized_name": "generic-terraform-safety-operator",
+      "providers": [
+        "OpenTofu",
+        "Terraform"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate; prefer upstream companion first",
+          "reason": "Proposed only if the Anton Babenko and official HashiCorp skills leave a durable local orchestration gap.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "gke-observability skill"
+      ],
+      "blockers": [
+        "Add mutation approval, identity and project checks, rollback, and evidence boundaries."
+      ],
+      "candidate_types": [
+        "external-companion"
+      ],
+      "display_name": "Google gke-observability",
+      "disposition": "priority-review",
+      "domains": [
+        "gcp",
+        "kubernetes",
+        "observability"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-gke-observability",
+      "normalized_name": "gke-observability",
+      "providers": [
+        "Google Cloud"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 80; borrow or pilot after safety additions",
+          "reason": "Relevant official GKE observability workflow with strong operational scope.",
+          "reference": "https://github.com/google/skills",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Audit asset provenance, downloads, subprocesses, and generated-output licensing."
+      ],
+      "candidate_types": [
+        "external-companion"
+      ],
+      "display_name": "Huashu Design",
+      "disposition": "quarantine",
+      "domains": [
+        "design",
+        "frontend",
+        "visual-quality"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-huashu-design",
+      "normalized_name": "huashu-design",
+      "providers": [
+        "Huashu Design"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "quarantine",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 78; repair or isolated pilot only",
+          "reason": "Strong high-fidelity design loop, but broad dependencies and remote asset behavior need controlled review.",
+          "reference": "https://github.com/alchaincyf/huashu-design",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Define supported runtimes and ownership boundaries."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Install, update, diff, and rollback lifecycle manager",
+      "disposition": "discovery",
+      "domains": [
+        "agent-skills",
+        "lifecycle-management"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-install-update-diff-rollback-lifecycle-manager",
+      "normalized_name": "install-update-diff-rollback-lifecycle-manager",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed to make personal runtime installation and upgrades reversible and drift-aware.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "langchain-ai/langchain-skills"
+      ],
+      "blockers": [
+        "Confirm a compatible license and pin exact child revisions before reuse."
+      ],
+      "candidate_types": [
+        "reference-pattern"
+      ],
+      "display_name": "LangChain skills",
+      "disposition": "quarantine",
+      "domains": [
+        "agent-development",
+        "agent-skills"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-langchain-skills",
+      "normalized_name": "langchain-skills",
+      "providers": [
+        "LangChain"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "quarantine",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 77; reference only",
+          "reason": "Official repository and evaluation evidence are useful, but the surveyed revision had no root license file.",
+          "reference": "https://github.com/langchain-ai/langchain-skills",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "langfuse"
+      ],
+      "blockers": [
+        "Compare behavior with any Langfuse skill already installed locally before selecting boundaries."
+      ],
+      "candidate_types": [
+        "external-companion"
+      ],
+      "display_name": "Langfuse agent skill",
+      "disposition": "priority-review",
+      "domains": [
+        "agent-observability",
+        "prompt-management"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-langfuse",
+      "normalized_name": "langfuse",
+      "providers": [
+        "Langfuse"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 84; strong companion",
+          "reason": "Official progressive-disclosure skill covering tracing, prompts, datasets, scores, documentation, CLI, and MCP.",
+          "reference": "https://langfuse.com/docs/api-and-data-platform/features/agent-skill",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Define false-merge and false-split evaluation fixtures."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Local semantic deduplicator and name-collision detector",
+      "disposition": "discovery",
+      "domains": [
+        "agent-skills",
+        "catalog-management"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-local-semantic-deduplicator-name-collision-detector",
+      "normalized_name": "local-semantic-deduplicator-name-collision-detector",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed to detect behavior overlap and provenance collisions beyond exact file or folder names.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Define reliable per-skill adoption evidence and fail-closed behavior when it is unavailable."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Marketplace evidence normalizer",
+      "disposition": "discovery",
+      "domains": [
+        "agent-skills",
+        "provenance"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-marketplace-evidence-normalizer",
+      "normalized_name": "marketplace-evidence-normalizer",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed after observing that marketplaces can present parent-repository stars as skill-level popularity.",
+          "reference": "https://mcpmarket.com/tools/skills",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Define who reviews in the destination repository and what evidence they need, without coupling Noesis to that repository's sync flow."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Personal skill promotion decision assistant",
+      "disposition": "discovery",
+      "domains": [
+        "agent-skills",
+        "governance"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-personal-skill-promotion-decision-assistant",
+      "normalized_name": "personal-skill-promotion-decision-assistant",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed to assemble evidence for an explicit decision to promote a Noesis skill into another repository, without performing the promotion.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "Personal registry and lifecycle manager"
+      ],
+      "blockers": [
+        "Compare the proposed behavior with the existing Noesis registry harness before creating a skill."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Personal skill registry and task router",
+      "disposition": "priority-review",
+      "domains": [
+        "agent-skills",
+        "catalog-management",
+        "lifecycle-management"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-personal-skill-registry-task-router",
+      "normalized_name": "personal-skill-registry-task-router",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "specified",
+          "original_status": "converged priority 3",
+          "reason": "Would route tasks and retain lane, revision, license, conflicts, install targets, upgrades, rollback, and deprecation state.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "Behavioral evaluation harness"
+      ],
+      "blockers": [
+        "Define a minimal portable scenario contract and baseline comparison method."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Repo-wide behavioral evaluation harness",
+      "disposition": "priority-review",
+      "domains": [
+        "agent-skills",
+        "evaluation"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-repo-wide-behavioral-evaluation-harness",
+      "normalized_name": "repo-wide-behavioral-evaluation-harness",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "specified",
+          "original_status": "converged priority 2",
+          "reason": "Would run pressure scenarios, safety negatives, outcome checks, portability checks, and cross-agent comparisons.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "shadcn-ui/shadcn"
+      ],
+      "blockers": [
+        "Verify exact upstream revision if used as a runtime companion."
+      ],
+      "candidate_types": [
+        "external-companion"
+      ],
+      "display_name": "Official Shadcn skill",
+      "disposition": "reference-only",
+      "domains": [
+        "frontend",
+        "ui-components"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-shadcn",
+      "normalized_name": "shadcn",
+      "providers": [
+        "Shadcn"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "reference-only",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 83; use as upstream reference",
+          "reason": "High-quality project-aware workflow, but an installed Shadcn skill already covers the domain.",
+          "reference": "https://www.ui-skills.com/skills/shadcn-ui/shadcn/",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Define the portable lock schema and update policy."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Skill provenance lockfile and SBOM generator",
+      "disposition": "discovery",
+      "domains": [
+        "agent-skills",
+        "provenance",
+        "security"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-skill-provenance-lockfile-sbom-generator",
+      "normalized_name": "skill-provenance-lockfile-sbom-generator",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed to record exact revisions, hashes, licenses, bundled assets, and dependency surfaces for personal skills.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Define network access, rate limits, and alert ownership."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Stale dependency and remote-reference watcher",
+      "disposition": "discovery",
+      "domains": [
+        "agent-skills",
+        "maintenance",
+        "security"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-stale-dependency-remote-reference-watcher",
+      "normalized_name": "stale-dependency-remote-reference-watcher",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed to detect drifting APIs, unpinned remote instructions, and stale skill dependencies.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "antonbabenko/terraform-skill"
+      ],
+      "blockers": [
+        "Compare with official HashiCorp skills and pin the exact revision before use."
+      ],
+      "candidate_types": [
+        "external-companion"
+      ],
+      "display_name": "Anton Babenko Terraform skill",
+      "disposition": "priority-review",
+      "domains": [
+        "infrastructure-as-code",
+        "terraform"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-terraform-skill",
+      "normalized_name": "terraform-skill",
+      "providers": [
+        "OpenTofu",
+        "Terraform"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 91; strongest pilot",
+          "reason": "Versioned, diagnose-first, tested, broadly portable, and Apache-2.0 at the surveyed revision.",
+          "reference": "https://github.com/antonbabenko/terraform-skill",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Define labeled positive, near-miss, and negative prompt fixtures."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "Trigger-accuracy and false-activation evaluator",
+      "disposition": "discovery",
+      "domains": [
+        "agent-skills",
+        "evaluation"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-trigger-accuracy-false-activation-evaluator",
+      "normalized_name": "trigger-accuracy-false-activation-evaluator",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "discovery",
+          "evidence_tier": "specified",
+          "original_status": "ideation candidate",
+          "reason": "Proposed to measure whether skills activate when needed and stay inactive when irrelevant.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [],
+      "blockers": [
+        "Define the minimum visual and accessibility evidence contract without duplicating upstream skills."
+      ],
+      "candidate_types": [
+        "meta-skill"
+      ],
+      "display_name": "UI delivery and QA orchestrator",
+      "disposition": "priority-review",
+      "domains": [
+        "accessibility",
+        "frontend",
+        "ui-quality",
+        "visual-testing"
+      ],
+      "evidence_tier": "specified",
+      "id": "discovery-ui-delivery-qa-orchestrator",
+      "normalized_name": "ui-delivery-qa-orchestrator",
+      "providers": [],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "specified",
+          "original_status": "converged priority 5",
+          "reason": "Would route to existing Shadcn, React, accessibility, motion, and visual-quality sources while enforcing one local acceptance harness.",
+          "reference": "research:2026-07-15-external-ecosystem-survey",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "vercel-optimize"
+      ],
+      "blockers": [
+        "Confirm a real Vercel project need before installing or adapting."
+      ],
+      "candidate_types": [
+        "external-companion"
+      ],
+      "display_name": "Vercel optimize",
+      "disposition": "priority-review",
+      "domains": [
+        "deployment",
+        "performance",
+        "vercel"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-vercel-optimize",
+      "normalized_name": "vercel-optimize",
+      "providers": [
+        "Vercel"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 88; conditional pilot",
+          "reason": "Official metric-first optimization workflow with version-aware evidence gates for Vercel projects.",
+          "reference": "https://github.com/vercel-labs/agent-skills",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "vercel-react-best-practices"
+      ],
+      "blockers": [
+        "Pin the child revision and compare with installed frontend guidance."
+      ],
+      "candidate_types": [
+        "external-companion"
+      ],
+      "display_name": "Vercel React best practices",
+      "disposition": "priority-review",
+      "domains": [
+        "frontend",
+        "react"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-vercel-react-best-practices",
+      "normalized_name": "vercel-react-best-practices",
+      "providers": [
+        "Vercel"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "priority-review",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 87; strong external companion",
+          "reason": "Strong official React guidance; linking the pinned upstream is preferable to copying it.",
+          "reference": "https://github.com/vercel-labs/agent-skills",
+          "stream": "external-ecosystem"
+        }
+      ]
+    },
+    {
+      "aliases": [
+        "web-design-guidelines"
+      ],
+      "blockers": [
+        "Replace remote mutable instructions with a pinned auditable input before execution."
+      ],
+      "candidate_types": [
+        "external-companion"
+      ],
+      "display_name": "Vercel web design guidelines",
+      "disposition": "quarantine",
+      "domains": [
+        "design",
+        "frontend",
+        "review"
+      ],
+      "evidence_tier": "implemented",
+      "id": "discovery-web-design-guidelines",
+      "normalized_name": "web-design-guidelines",
+      "providers": [
+        "Vercel"
+      ],
+      "source_memberships": [
+        {
+          "disposition": "quarantine",
+          "evidence_tier": "implemented",
+          "original_status": "provisional score 72; borrow patterns only",
+          "reason": "Useful review patterns, but the surveyed behavior fetched unpinned remote instructions before each review.",
+          "reference": "https://github.com/vercel-labs/agent-skills",
+          "stream": "external-ecosystem"
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "collision_groups": [],
+    "cross_stream_merged_rows": 0,
+    "declared_extraction_coverage_percent": 100.0,
+    "input_entries": 29,
+    "known_collision_visibility_percent": null,
+    "lifecycle_completeness_percent": 100.0,
+    "normalized_rows": 29,
+    "provenance_completeness_percent": 100.0,
+    "retained_candidates": 29,
+    "total_mention_reduction": 0,
+    "within_stream_merged_mentions": 0
+  },
+  "research_date": "2026-07-15",
+  "schema_version": "1.0.0",
+  "streams": [
+    {
+      "candidate_rows": 29,
+      "file": "external-ecosystem-candidates.json",
+      "input_entries": 29,
+      "sha256": "4ce7a192f8f106ca7f5c01d476f0dc2db2a604472a9495d127320034fd57e69a",
+      "stream_id": "external-ecosystem"
+    }
+  ]
+}

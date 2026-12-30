@@ -1,0 +1,27 @@
+title: "[General] "
+labels:
+  - discussion
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this category for Noesis topics that do not fit a more specific discussion. Do not post secrets, private data, or vulnerability details.
+  - type: textarea
+    id: topic
+    attributes:
+      label: Topic
+      description: What would you like the community to discuss?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Include relevant sources, revisions, prior work, and repository paths.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed credentials, private data, private URLs, and vulnerability details.
+          required: true

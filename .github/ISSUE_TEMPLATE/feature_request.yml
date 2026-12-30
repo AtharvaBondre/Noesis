@@ -1,0 +1,46 @@
+name: Feature request
+description: Propose an evidence-backed improvement to Noesis.
+title: "[Feature]: "
+labels:
+  - enhancement
+  - needs-triage
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What limitation or recurring need should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the behavior, affected paths, and evidence supporting it.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Primary area
+      options:
+        - Research
+        - Registry and provenance
+        - Quarantine and review
+        - Skills
+        - Evaluations
+        - Repository tooling
+        - Documentation and governance
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Repository boundaries
+      options:
+        - label: This proposal keeps Noesis independent from external synchronization flows.
+          required: true

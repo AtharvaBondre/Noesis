@@ -1,0 +1,15 @@
+{
+  "$schema": "schemas/registry.schema.json",
+  "schema_version": "1.0.0",
+  "records": [
+    {
+      "id": "candidate-20260715-ai-sre-skill-corpus",
+      "kind": "candidate",
+      "title": "Agent skill discovery candidate corpus",
+      "status": "draft",
+      "path": "research/skill-ecosystem-corpus/candidate-corpus.md",
+      "source_ids": [],
+      "related_ids": []
+    }
+  ]
+}

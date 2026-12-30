@@ -1,0 +1,69 @@
+project:
+  title: "Noesis Agent Skill Discovery Candidate Corpus"
+  question: "Which previously discovered skills should enter Noesis as traceable discovery candidates, and how can they be deduplicated without implying acceptance?"
+  status: concluded
+  started: "2026-07-15"
+  domain: "Agent skills"
+
+literature:
+  key_papers: []
+  open_problems:
+    - "Skill directories rarely distinguish parent-repository popularity from skill-level usage."
+    - "Catalogs use different names, domains, and lifecycle states for overlapping behaviors."
+  evidence_gaps:
+    - "Many proposed skills lack immutable upstream revisions or explicit licenses."
+    - "Marketplace entries often lack reproducible behavioral evaluations."
+
+hypotheses:
+  - id: H1
+    statement: "The surveyed inventories can be normalized into one queue with at least 95 percent of enumerated entries retaining a source stream and original status."
+    status: supported
+    motivation: "High provenance retention is required before deduplication is trustworthy."
+    parent: null
+    priority: high
+  - id: H2
+    statement: "Exact-name, normalized-name, and behavior-key matching will expose meaningful overlap without silently merging provider-specific variants."
+    status: open
+    motivation: "The corpus must reduce duplicate work while preserving real specializations."
+    parent: null
+    priority: high
+  - id: H3
+    statement: "Official provenance, recency, license clarity, and behavioral evidence rank candidate quality more reliably than marketplace popularity alone."
+    status: open
+    motivation: "Popularity signals can be inherited or stale and must not bypass safety gates."
+    parent: null
+    priority: high
+
+experiments:
+  proxy_metric: "percentage of enumerated source entries represented with source, name, type, original status, evidence tier, and deterministic candidate identity"
+  baseline_value: 0
+  best_value: 100
+  total_runs: 2
+  trajectory:
+    - run_id: "run_001"
+      hypothesis: "H1,H2,H3"
+      metric_value: 100
+      delta: 100
+      wall_time_min: null
+      change_summary: "First normalization of the survey inputs into a deterministic discovery queue."
+      timestamp: "2026-07-15"
+    - run_id: "run_002"
+      hypothesis: "H1,H2,H3"
+      metric_value: 100
+      delta: 0
+      wall_time_min: null
+      change_summary: "Public rebuild from the one public-source stream: 29 entries, 29 rows, 29 candidates, no merges, no collisions."
+      timestamp: "2026-12-30"
+
+outer_loop:
+  cycle: 1
+  last_direction: conclude
+  last_reflection: "The intake question is answered for the public stream: every declared entry is kept in a deterministic discovery queue. H2 and H3 stay open until there is overlap data and child evaluations. Further work is child review and evaluation, not more unbounded ingestion."
+
+workspace:
+  findings: "findings.md"
+  log: "research-log.md"
+  literature_dir: "sources/"
+  experiments_dir: "experiments/"
+  to_human_dir: "to_human/"
+  paper_dir: "paper/"

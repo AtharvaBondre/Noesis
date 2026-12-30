@@ -1,0 +1,126 @@
+- name: bug
+  color: d73a4a
+  description: Reproducible behavior that is incorrect.
+- name: enhancement
+  color: a2eeef
+  description: Proposed improvement or new capability.
+- name: needs-triage
+  color: fbca04
+  description: Awaiting classification and scope review.
+- name: source-review
+  color: 5319e7
+  description: Candidate external source requiring provenance and safety review.
+- name: evaluation
+  color: 1d76db
+  description: Evaluation scenario, rubric, fixture, or result.
+- name: quarantine
+  color: e99695
+  description: Material blocked on a documented release condition.
+- name: documentation
+  color: 0075ca
+  description: Documentation-only change.
+- name: governance
+  color: c5def5
+  description: Project policy, ownership, or decision process.
+- name: question
+  color: d876e3
+  description: Request for usage or process clarification.
+- name: dependencies
+  color: 0366d6
+  description: Automated or manual dependency update.
+- name: security
+  color: b60205
+  description: Public security policy work without vulnerability details.
+- name: breaking-change
+  color: b60205
+  description: Change requiring migration or incompatible consumer updates.
+- name: good first issue
+  color: 7057ff
+  description: Small, well-scoped work suitable for a first contribution.
+- name: help wanted
+  color: 008672
+  description: Maintainer-confirmed contribution help is welcome.
+- name: duplicate
+  color: cfd3d7
+  description: Existing issue or discussion already covers this work.
+- name: not-planned
+  color: ffffff
+  description: Clear decision not to pursue this work in the current scope.
+- name: ignore-for-release
+  color: eeeeee
+  description: Exclude this change from generated release notes.
+- name: discussion
+  color: c5def5
+  description: Topic routed through GitHub Discussions.
+- name: area:research
+  color: 0e8a16
+  description: Research notes, source analysis, or synthesis.
+- name: area:registry
+  color: 0e8a16
+  description: Registry data, schemas, catalog, or provenance records.
+- name: area:quarantine
+  color: 0e8a16
+  description: Quarantine intake, release conditions, or blocked material.
+- name: area:skills
+  color: 0e8a16
+  description: Personal skill drafts or accepted skills.
+- name: area:evaluations
+  color: 0e8a16
+  description: Evaluation fixtures, rubrics, runs, or evidence.
+- name: area:tooling
+  color: 0e8a16
+  description: Repository validation, generation, or maintenance tooling.
+- name: area:community
+  color: 0e8a16
+  description: Community health, governance, support, or release metadata.
+- name: status:blocked
+  color: b60205
+  description: Cannot proceed until a stated blocking condition changes.
+- name: status:needs-review
+  color: fbca04
+  description: Ready for a maintainer or specialist review.
+- name: status:ready
+  color: 0e8a16
+  description: Meets the stated prerequisites for its next step.
+- name: risk:low
+  color: c2e0c6
+  description: Limited impact with straightforward recovery.
+- name: risk:medium
+  color: f9d0c4
+  description: Material impact requiring deliberate review.
+- name: risk:high
+  color: b60205
+  description: Security, privacy, licensing, or irreversible-impact risk.
+- name: provenance:complete
+  color: 0e8a16
+  description: Required source, revision, license, hash, and attribution are recorded.
+- name: provenance:incomplete
+  color: fbca04
+  description: One or more required provenance fields remain unresolved.
+- name: license-review
+  color: d93f0b
+  description: Licensing or redistribution terms require review.
+- name: bounty:proposal
+  color: d4c5f9
+  description: Possible bounty with incomplete terms or funding; no offer exists.
+- name: bounty:open
+  color: 0e8a16
+  description: All BOUNTIES.md opening conditions are recorded and claims are open.
+- name: bounty:claimed
+  color: 1d76db
+  description: A claimant was confirmed under the published terms.
+- name: bounty:submitted
+  color: 5319e7
+  description: Required work or evidence was submitted for review.
+- name: bounty:accepted
+  color: 0e8a16
+  description: The named reviewer confirmed all acceptance tests.
+- name: bounty:fulfilled
+  color: 006b2d
+  description: The sponsor confirmed delivery of the stated reward.
+- name: bounty:closed
+  color: 6a737d
+  description: Bounty issue and fulfillment record are final.
+- name: bounty:cancelled
+  color: b60205
+  description: Ended under the cancellation terms published for the bounty.

@@ -1,0 +1,32 @@
+title: "[Show and tell] "
+labels:
+  - discussion
+body:
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you make or learn?
+      description: Share the result and why it may be useful to Noesis contributors.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, provenance, and license
+      description: Link sources and revisions, state the license, and describe how the result was evaluated.
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Limitations
+      description: Identify failure cases, unresolved questions, and material that remains in quarantine.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Sharing check
+      options:
+        - label: I have the right to share this material and removed private or sensitive information.
+          required: true

@@ -1,0 +1,50 @@
+name: Source review
+description: Propose an external source for provenance and safety review.
+title: "[Source]: "
+labels:
+  - source-review
+  - needs-triage
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Canonical source URL
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Exact revision
+      description: Prefer an immutable commit, release, or content identifier.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Reported license
+      description: State the license and link to its canonical text.
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Research value
+      description: What claim, technique, or behavior is worth evaluating?
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Known risks and unresolved questions
+      description: Include executable files, downloads, external writes, and licensing uncertainty.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I have not copied unreviewed source content into accepted repository paths.
+          required: true
+        - label: I removed credentials, private data, and private URLs.
+          required: true

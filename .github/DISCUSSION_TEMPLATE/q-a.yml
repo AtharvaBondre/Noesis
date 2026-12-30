@@ -1,0 +1,26 @@
+title: "[Q&A] "
+labels:
+  - discussion
+  - question
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to understand or accomplish?
+    validations:
+      required: true
+  - type: textarea
+    id: attempts
+    attributes:
+      label: Context and attempts
+      description: Include the relevant revision, documentation read, and sanitized output.
+    validations:
+      required: true
+  - type: checkboxes
+    id: security
+    attributes:
+      label: Security check
+      options:
+        - label: This discussion contains no secrets, private data, or vulnerability details.
+          required: true
